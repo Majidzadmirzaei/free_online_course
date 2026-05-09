@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>35 Free Online Courses — Maid Zadmirzai</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #0B0F2A;
+    --purple: #6C5CE7;
+    --purple-light: #EEF0FF;
+    --teal: #00B894;
+    --teal-light: #E0FAF4;
+    --coral: #E17055;
+    --coral-light: #FDF0EC;
+    --blue: #0984E3;
+    --blue-light: #EBF5FF;
+    --gold: #FDCB6E;
+    --text: #1a1a2e;
+    --muted: #666680;
+    --border: #EBEBF5;
+    --white: #FFFFFF;
+    --bg: #F7F8FC;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--navy);
+    padding: 60px 40px 50px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 320px; height: 320px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(108,92,231,0.35) 0%, transparent 70%);
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -60px; left: -60px;
+    width: 240px; height: 240px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(0,184,148,0.25) 0%, transparent 70%);
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(253,203,110,0.15);
+    border: 1px solid rgba(253,203,110,0.4);
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 30px;
+    margin-bottom: 24px;
+  }
+  .badge span { font-size: 14px; }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 6vw, 64px);
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1.1;
+    margin-bottom: 16px;
+    position: relative;
+    z-index: 1;
+  }
+  .hero h1 em {
+    font-style: normal;
+    color: var(--gold);
+  }
+  .hero-sub {
+    font-size: 16px;
+    color: rgba(255,255,255,0.6);
+    max-width: 520px;
+    line-height: 1.7;
+    margin-bottom: 36px;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* ── LINKEDIN POST TEXT ── */
+  .post-text {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 16px;
+    padding: 24px 28px;
+    position: relative;
+    z-index: 1;
+  }
+  .post-text p {
+    font-size: 14.5px;
+    color: rgba(255,255,255,0.82);
+    line-height: 1.75;
+    margin-bottom: 10px;
+  }
+  .post-text p:last-child { margin-bottom: 0; }
+  .post-text .hashtags { color: rgba(108,92,231,0.9); font-size: 13px; }
+
+  /* ── STATS ── */
+  .stats-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    background: var(--navy);
+    border-top: 1px solid rgba(255,255,255,0.06);
+  }
+  .stat-item {
+    padding: 24px 20px;
+    text-align: center;
+    border-right: 1px solid rgba(255,255,255,0.06);
+    transition: background 0.2s;
+  }
+  .stat-item:last-child { border-right: none; }
+  .stat-item:hover { background: rgba(255,255,255,0.04); }
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .stat-lbl { font-size: 12px; color: rgba(255,255,255,0.45); letter-spacing: 0.05em; }
+
+  /* ── MAIN CONTENT ── */
+  .main { max-width: 860px; margin: 0 auto; padding: 48px 24px; }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 24px;
+  }
+
+  /* ── CATEGORY CARDS ── */
+  .cat-grid { display: flex; flex-direction: column; gap: 16px; margin-bottom: 56px; }
+
+  .cat-card {
+    background: var(--white);
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1.5px solid var(--border);
+    transition: box-shadow 0.25s, transform 0.25s;
+  }
+  .cat-card:hover { box-shadow: 0 8px 40px rgba(0,0,0,0.08); transform: translateY(-2px); }
+
+  .cat-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 28px;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+  }
+  .cat-header:hover { background: rgba(0,0,0,0.015); }
+
+  .cat-left { display: flex; align-items: center; gap: 16px; }
+  .cat-icon {
+    width: 48px; height: 48px;
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+  }
+  .cat-title-wrap {}
+  .cat-title { font-size: 17px; font-weight: 600; color: var(--text); margin-bottom: 3px; }
+  .cat-meta { font-size: 13px; color: var(--muted); }
+
+  .cat-right { display: flex; align-items: center; gap: 12px; }
+  .cat-count-badge {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 4px 14px;
+    border-radius: 20px;
+  }
+  .chevron {
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    background: var(--bg);
+    display: flex; align-items: center; justify-content: center;
+    transition: transform 0.3s, background 0.2s;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .cat-card.open .chevron { transform: rotate(180deg); }
+
+  .cat-body {
+    display: none;
+    padding: 0 28px 20px;
+    animation: slideDown 0.25s ease;
+  }
+  .cat-card.open .cat-body { display: block; }
+
+  @keyframes slideDown {
+    from { opacity: 0; transform: translateY(-8px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .divider { height: 1px; background: var(--border); margin-bottom: 16px; }
+
+  .course-list { display: flex; flex-direction: column; gap: 8px; }
+
+  .course-link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 13px 16px;
+    border-radius: 12px;
+    text-decoration: none;
+    border: 1px solid transparent;
+    transition: all 0.18s;
+    background: transparent;
+  }
+  .course-link:hover {
+    border-color: var(--border);
+    background: var(--bg);
+    transform: translateX(4px);
+  }
+  .course-num {
+    width: 30px; height: 30px;
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+    flex-shrink: 0;
+    color: var(--white);
+  }
+  .course-info { flex: 1; }
+  .course-name { font-size: 14.5px; font-weight: 500; color: var(--text); line-height: 1.4; margin-bottom: 2px; }
+  .course-url { font-size: 12px; color: var(--muted); }
+  .course-arrow {
+    font-size: 18px;
+    opacity: 0;
+    transition: opacity 0.18s, transform 0.18s;
+    color: var(--muted);
+  }
+  .course-link:hover .course-arrow { opacity: 1; transform: translateX(3px); }
+
+  /* ── CATEGORY COLOR THEMES ── */
+  .theme-purple .cat-icon { background: var(--purple-light); }
+  .theme-purple .cat-count-badge { background: var(--purple-light); color: var(--purple); }
+  .theme-purple .course-num { background: var(--purple); }
+  .theme-purple .course-link:hover .course-name { color: var(--purple); }
+  .theme-purple .cat-card:hover { border-color: rgba(108,92,231,0.25); }
+
+  .theme-teal .cat-icon { background: var(--teal-light); }
+  .theme-teal .cat-count-badge { background: var(--teal-light); color: var(--teal); }
+  .theme-teal .course-num { background: var(--teal); }
+  .theme-teal .course-link:hover .course-name { color: var(--teal); }
+  .theme-teal .cat-card:hover { border-color: rgba(0,184,148,0.25); }
+
+  .theme-coral .cat-icon { background: var(--coral-light); }
+  .theme-coral .cat-count-badge { background: var(--coral-light); color: var(--coral); }
+  .theme-coral .course-num { background: var(--coral); }
+  .theme-coral .course-link:hover .course-name { color: var(--coral); }
+  .theme-coral .cat-card:hover { border-color: rgba(225,112,85,0.25); }
+
+  .theme-blue .cat-icon { background: var(--blue-light); }
+  .theme-blue .cat-count-badge { background: var(--blue-light); color: var(--blue); }
+  .theme-blue .course-num { background: var(--blue); }
+  .theme-blue .course-link:hover .course-name { color: var(--blue); }
+  .theme-blue .cat-card:hover { border-color: rgba(9,132,227,0.25); }
+
+  /* ── BAR CHART ── */
+  .chart-section { margin-bottom: 56px; }
+  .chart-card {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 32px 36px;
+    border: 1.5px solid var(--border);
+  }
+  .chart-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 28px;
+    color: var(--text);
+  }
+  .bar-row { margin-bottom: 20px; }
+  .bar-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+  .bar-label { font-size: 14px; font-weight: 500; color: var(--text); display: flex; align-items: center; gap: 8px; }
+  .bar-dot { width: 9px; height: 9px; border-radius: 50%; }
+  .bar-pct { font-size: 13px; font-weight: 600; color: var(--muted); }
+  .bar-track {
+    height: 10px;
+    background: var(--bg);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 6px;
+    transition: width 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+    width: 0;
+  }
+
+  /* ── FOOTER ── */
+  .footer {
+    background: var(--navy);
+    padding: 40px;
+    text-align: center;
+  }
+  .footer-inner { max-width: 600px; margin: 0 auto; }
+  .avatar-ring {
+    width: 64px; height: 64px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--purple), var(--teal));
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 16px;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: 1px;
+  }
+  .footer-name { font-size: 13px; color: rgba(255,255,255,0.45); margin-bottom: 6px; letter-spacing: 0.05em; }
+  .footer-email {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--gold);
+    margin-bottom: 24px;
+    letter-spacing: 0.02em;
+  }
+  .footer-tags { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .footer-tag {
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 5px 14px;
+    border-radius: 20px;
+  }
+
+  /* ── EXPAND ALL BUTTON ── */
+  .controls { display: flex; justify-content: flex-end; margin-bottom: 16px; }
+  .btn-expand {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--purple);
+    background: var(--purple-light);
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .btn-expand:hover { background: #dddaf9; }
+
+  @media (max-width: 600px) {
+    .stats-strip { grid-template-columns: repeat(2, 1fr); }
+    .hero { padding: 40px 20px 36px; }
+    .main { padding: 32px 16px; }
+    .cat-header { padding: 18px 20px; }
+    .cat-body { padding: 0 20px 16px; }
+    .chart-card { padding: 24px 20px; }
+    .footer { padding: 32px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div style="max-width:860px;margin:0 auto;">
+    <div class="badge"><span>🎓</span> Curated by Maid Zadmirzai</div>
+    <h1>35 <em>Free</em> Online<br>Courses Worth<br>Bookmarking</h1>
+    <p class="hero-sub">Knowledge shouldn't have a price tag. Whether you're pivoting careers, sharpening your skills, or diving into research — these 35 free courses from top universities cover everything.</p>
+
+    <div class="post-text">
+      <p>📌 Save this post — 35 FREE courses across Data Science & ML, Computer Science & Programming, Research Methods, and Entrepreneurship.</p>
+      <p>No excuses. No cost. Just learning. 🚀 Click any course below to open it directly.</p>
+      <p>♻️ Repost to help someone in your network level up — you never know whose life you might change.</p>
+      <p class="hashtags">#FreeEducation &nbsp;#OnlineLearning &nbsp;#DataScience &nbsp;#MachineLearning &nbsp;#Python &nbsp;#Research &nbsp;#CareerGrowth &nbsp;#OpenCourseWare</p>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-strip">
+  <div class="stat-item">
+    <div class="stat-num" style="color:#FDCB6E;">35</div>
+    <div class="stat-lbl">Total Courses</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num" style="color:#00B894;">4</div>
+    <div class="stat-lbl">Categories</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num" style="color:#6C5CE7;">$0</div>
+    <div class="stat-lbl">Cost to Enroll</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num" style="color:#0984E3;">∞</div>
+    <div class="stat-lbl">Learning Potential</div>
+  </div>
+</div>
+
+<!-- MAIN -->
+<main class="main">
+
+  <p class="section-label">Browse by category — click to expand & open courses</p>
+
+  <div class="controls">
+    <button class="btn-expand" onclick="toggleAll()">Expand All Categories</button>
+  </div>
+
+  <div class="cat-grid">
+
+    <!-- PURPLE: Data Science & ML -->
+    <div class="cat-card theme-purple" id="cat-1">
+      <div class="cat-header" onclick="toggle('cat-1')">
+        <div class="cat-left">
+          <div class="cat-icon">📊</div>
+          <div class="cat-title-wrap">
+            <div class="cat-title">Data Science & Machine Learning</div>
+            <div class="cat-meta">From linear models to deep learning</div>
+          </div>
+        </div>
+        <div class="cat-right">
+          <div class="cat-count-badge">7 courses</div>
+          <div class="chevron">▾</div>
+        </div>
+      </div>
+      <div class="cat-body">
+        <div class="divider"></div>
+        <div class="course-list">
+          <a class="course-link" href="https://lnkd.in/gUNVYgGB" target="_blank">
+            <div class="course-num">01</div>
+            <div class="course-info"><div class="course-name">Data Science: Machine Learning</div><div class="course-url">lnkd.in/gUNVYgGB</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/g_T7tAdm" target="_blank">
+            <div class="course-num">02</div>
+            <div class="course-info"><div class="course-name">Machine Learning with Python: from linear models to deep learning</div><div class="course-url">lnkd.in/g_T7tAdm</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/gCeihcZN" target="_blank">
+            <div class="course-num">03</div>
+            <div class="course-info"><div class="course-name">Data Analysis: statistical modeling and computation in applications</div><div class="course-url">lnkd.in/gCeihcZN</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/gv9RV9Zc" target="_blank">
+            <div class="course-num">04</div>
+            <div class="course-info"><div class="course-name">High-dimensional data analysis</div><div class="course-url">lnkd.in/gv9RV9Zc</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/gUY3jd8v" target="_blank">
+            <div class="course-num">05</div>
+            <div class="course-info"><div class="course-name">Statistics and R</div><div class="course-url">lnkd.in/gUY3jd8v</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/gfjuDp5y" target="_blank">
+            <div class="course-num">06</div>
+            <div class="course-info"><div class="course-name">Introduction to computational thinking and data science</div><div class="course-url">lnkd.in/gfjuDp5y</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/gygaeAcY" target="_blank">
+            <div class="course-num">07</div>
+            <div class="course-info"><div class="course-name">Introduction to artificial intelligence with Python</div><div class="course-url">lnkd.in/gygaeAcY</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- TEAL: CS & Programming -->
+    <div class="cat-card theme-teal" id="cat-2">
+      <div class="cat-header" onclick="toggle('cat-2')">
+        <div class="cat-left">
+          <div class="cat-icon">💻</div>
+          <div class="cat-title-wrap">
+            <div class="cat-title">Computer Science & Programming</div>
+            <div class="cat-meta">Python, JavaScript, Scratch & more</div>
+          </div>
+        </div>
+        <div class="cat-right">
+          <div class="cat-count-badge">8 courses</div>
+          <div class="chevron">▾</div>
+        </div>
+      </div>
+      <div class="cat-body">
+        <div class="divider"></div>
+        <div class="course-list">
+          <a class="course-link" href="https://lnkd.in/gR66-htH" target="_blank">
+            <div class="course-num">01</div>
+            <div class="course-info"><div class="course-name">Introduction to computer science</div><div class="course-url">lnkd.in/gR66-htH</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/gBDUf_Wx" target="_blank">
+            <div class="course-num">02</div>
+            <div class="course-info"><div class="course-name">Introduction to programming with Scratch</div><div class="course-url">lnkd.in/gBDUf_Wx</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/98gQ6N-H" target="_blank">
+            <div class="course-num">03</div>
+            <div class="course-info"><div class="course-name">Computer science for business professionals</div><div class="course-url">lnkd.in/98gQ6N-H</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/ghtwpNFJ" target="_blank">
+            <div class="course-num">04</div>
+            <div class="course-info"><div class="course-name">Software Construction</div><div class="course-url">lnkd.in/ghtwpNFJ</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/gwhMpWck" target="_blank">
+            <div class="course-num">05</div>
+            <div class="course-info"><div class="course-name">Introduction to computer science and programming using Python</div><div class="course-url">lnkd.in/gwhMpWck</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/gAdyf6xR" target="_blank">
+            <div class="course-num">06</div>
+            <div class="course-info"><div class="course-name">Introduction to programming with Python</div><div class="course-url">lnkd.in/gAdyf6xR</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/g_i5-SeG" target="_blank">
+            <div class="course-num">07</div>
+            <div class="course-info"><div class="course-name">Web programming with Python and JavaScript</div><div class="course-url">lnkd.in/g_i5-SeG</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/gfjUnHfd" target="_blank">
+            <div class="course-num">08</div>
+            <div class="course-info"><div class="course-name">Understanding technology</div><div class="course-url">lnkd.in/gfjUnHfd</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CORAL: Research Methods -->
+    <div class="cat-card theme-coral" id="cat-3">
+      <div class="cat-header" onclick="toggle('cat-3')">
+        <div class="cat-left">
+          <div class="cat-icon">🔬</div>
+          <div class="cat-title-wrap">
+            <div class="cat-title">Research Methods & Academic Writing</div>
+            <div class="cat-meta">Systematic reviews, meta-analysis, paper writing</div>
+          </div>
+        </div>
+        <div class="cat-right">
+          <div class="cat-count-badge">18 courses</div>
+          <div class="chevron">▾</div>
+        </div>
+      </div>
+      <div class="cat-body">
+        <div class="divider"></div>
+        <div class="course-list">
+          <a class="course-link" href="https://lnkd.in/gsh63GET" target="_blank">
+            <div class="course-num">01</div>
+            <div class="course-info"><div class="course-name">How to conduct and write a literature review</div><div class="course-url">lnkd.in/gsh63GET</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/giFW5q4y" target="_blank">
+            <div class="course-num">02</div>
+            <div class="course-info"><div class="course-name">The art and science of searching in systematic reviews</div><div class="course-url">lnkd.in/giFW5q4y</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/g6EEgCkW" target="_blank">
+            <div class="course-num">03</div>
+            <div class="course-info"><div class="course-name">Introduction to conducting systematic review</div><div class="course-url">lnkd.in/g6EEgCkW</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/g4au3w2j" target="_blank">
+            <div class="course-num">04</div>
+            <div class="course-info"><div class="course-name">Conduct a literature review</div><div class="course-url">lnkd.in/g4au3w2j</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/gVwGAzzY" target="_blank">
+            <div class="course-num">05</div>
+            <div class="course-info"><div class="course-name">Systematic literature review: an introduction</div><div class="course-url">lnkd.in/gVwGAzzY</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/gnpN9ivf" target="_blank">
+            <div class="course-num">06</div>
+            <div class="course-info"><div class="course-name">Introduction to systematic review and meta-analysis</div><div class="course-url">lnkd.in/gnpN9ivf</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/gbevCuy6" target="_blank">
+            <div class="course-num">07</div>
+            <div class="course-info"><div class="course-name">Creating a systematic literature review</div><div class="course-url">lnkd.in/gbevCuy6</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/ggnNeX5j" target="_blank">
+            <div class="course-num">08</div>
+            <div class="course-info"><div class="course-name">Systematic reviews and meta-analysis</div><div class="course-url">lnkd.in/ggnNeX5j</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/gqh3VKCC" target="_blank">
+            <div class="course-num">09</div>
+            <div class="course-info"><div class="course-name">Research methodologies</div><div class="course-url">lnkd.in/gqh3VKCC</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://shorturl.at/uNT58" target="_blank">
+            <div class="course-num">10</div>
+            <div class="course-info"><div class="course-name">Quantitative and qualitative research for beginners</div><div class="course-url">shorturl.at/uNT58</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://shorturl.at/ejnMY" target="_blank">
+            <div class="course-num">11</div>
+            <div class="course-info"><div class="course-name">Writing case studies: science of delivery</div><div class="course-url">shorturl.at/ejnMY</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/gFU8Nbrv" target="_blank">
+            <div class="course-num">12</div>
+            <div class="course-info"><div class="course-name">Research methodology: complete research project blueprint</div><div class="course-url">lnkd.in/gFU8Nbrv</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/g-ni3u5q" target="_blank">
+            <div class="course-num">13</div>
+            <div class="course-info"><div class="course-name">How to write a successful research paper</div><div class="course-url">lnkd.in/g-ni3u5q</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/gNRitBwX" target="_blank">
+            <div class="course-num">14</div>
+            <div class="course-info"><div class="course-name">Research proposal bootcamp: how to write a research proposal</div><div class="course-url">lnkd.in/gNRitBwX</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/g-xBFj4v" target="_blank">
+            <div class="course-num">15</div>
+            <div class="course-info"><div class="course-name">Understanding research methods</div><div class="course-url">lnkd.in/g-xBFj4v</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/giwTe2is" target="_blank">
+            <div class="course-num">16</div>
+            <div class="course-info"><div class="course-name">How to write and publish a scientific paper</div><div class="course-url">lnkd.in/giwTe2is</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/gRsWsUsq" target="_blank">
+            <div class="course-num">17</div>
+            <div class="course-info"><div class="course-name">Research for impact</div><div class="course-url">lnkd.in/gRsWsUsq</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/gnpN9ivf" target="_blank">
+            <div class="course-num">18</div>
+            <div class="course-info"><div class="course-name">Introduction to systematic review and meta-analysis (extended)</div><div class="course-url">lnkd.in/gnpN9ivf</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- BLUE: Entrepreneurship -->
+    <div class="cat-card theme-blue" id="cat-4">
+      <div class="cat-header" onclick="toggle('cat-4')">
+        <div class="cat-left">
+          <div class="cat-icon">🚀</div>
+          <div class="cat-title-wrap">
+            <div class="cat-title">Entrepreneurship</div>
+            <div class="cat-meta">Launch, grow, and lead your own venture</div>
+          </div>
+        </div>
+        <div class="cat-right">
+          <div class="cat-count-badge">2 courses</div>
+          <div class="chevron">▾</div>
+        </div>
+      </div>
+      <div class="cat-body">
+        <div class="divider"></div>
+        <div class="course-list">
+          <a class="course-link" href="https://lnkd.in/gN3-_Utz" target="_blank">
+            <div class="course-num">01</div>
+            <div class="course-info"><div class="course-name">Startup Success: how to launch a technology company in 6 steps</div><div class="course-url">lnkd.in/gN3-_Utz</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+          <a class="course-link" href="https://lnkd.in/gqkYmVAW" target="_blank">
+            <div class="course-num">02</div>
+            <div class="course-info"><div class="course-name">Becoming an Entrepreneur</div><div class="course-url">lnkd.in/gqkYmVAW</div></div>
+            <div class="course-arrow">→</div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end cat-grid -->
+
+  <!-- BAR CHART -->
+  <div class="chart-section">
+    <div class="chart-card">
+      <div class="chart-title">Course distribution by category</div>
+      <div class="bar-row">
+        <div class="bar-top">
+          <div class="bar-label"><div class="bar-dot" style="background:#E17055;"></div> Research Methods & Academic Writing</div>
+          <div class="bar-pct">18 courses · 51%</div>
+        </div>
+        <div class="bar-track"><div class="bar-fill" data-w="51" style="background:#E17055;"></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-top">
+          <div class="bar-label"><div class="bar-dot" style="background:#00B894;"></div> Computer Science & Programming</div>
+          <div class="bar-pct">8 courses · 23%</div>
+        </div>
+        <div class="bar-track"><div class="bar-fill" data-w="23" style="background:#00B894;"></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-top">
+          <div class="bar-label"><div class="bar-dot" style="background:#6C5CE7;"></div> Data Science & Machine Learning</div>
+          <div class="bar-pct">7 courses · 20%</div>
+        </div>
+        <div class="bar-track"><div class="bar-fill" data-w="20" style="background:#6C5CE7;"></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-top">
+          <div class="bar-label"><div class="bar-dot" style="background:#0984E3;"></div> Entrepreneurship</div>
+          <div class="bar-pct">2 courses · 6%</div>
+        </div>
+        <div class="bar-track"><div class="bar-fill" data-w="6" style="background:#0984E3;"></div></div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="avatar-ring">MZ</div>
+    <div class="footer-name">CURATED & SHARED BY</div>
+    <div class="footer-email">maid.zadmirzai@gmail.com</div>
+    <div class="footer-tags">
+      <span class="footer-tag">#FreeEducation</span>
+      <span class="footer-tag">#DataScience</span>
+      <span class="footer-tag">#MachineLearning</span>
+      <span class="footer-tag">#Python</span>
+      <span class="footer-tag">#Research</span>
+      <span class="footer-tag">#OpenCourseWare</span>
+      <span class="footer-tag">#CareerGrowth</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function toggle(id) {
+    const card = document.getElementById(id);
+    card.classList.toggle('open');
+  }
+
+  let allOpen = false;
+  function toggleAll() {
+    const cards = document.querySelectorAll('.cat-card');
+    const btn = document.querySelector('.btn-expand');
+    allOpen = !allOpen;
+    cards.forEach(c => allOpen ? c.classList.add('open') : c.classList.remove('open'));
+    btn.textContent = allOpen ? 'Collapse All' : 'Expand All Categories';
+  }
+
+  // Animate bars on load
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      document.querySelectorAll('.bar-fill').forEach(bar => {
+        bar.style.width = bar.dataset.w + '%';
+      });
+    }, 300);
+  });
+</script>
+</body>
+</html>
